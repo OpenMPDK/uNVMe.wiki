@@ -2,6 +2,7 @@ uNVMe, userspace NVMe Device Driver, is geared to serve LBA SSD as well as KV SS
 
 To take advantage of user space driver, uNVMe has designed and implemented as extension of Intel DPDK/SPDK, 
 and further provides additional customer values below.
+  - Provides APIs and BM Tools such as fio io engine for KV SSD.
   - Provides sophisticated means to tune host cpu and memory resource usage.
   - Handles diverse IO characteristics out of real world application such as async IO and queue sharing.
   - Provide APIs for an application to easier integration by abstracting NVMe protocol and hugepage memory nature.
