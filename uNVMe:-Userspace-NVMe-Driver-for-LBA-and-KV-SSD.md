@@ -17,6 +17,6 @@ Please take into links below for details of OpenMPDK-uNVMe
 
 <br>
 uNVMe is provided as one of components of the KV host software.
-Please refer to <code>https://github.com/OpenMPDK/KVSSD</code> for all the KV SSD host software components.
+Please refer to <code><a href="https://github.com/OpenMPDK/KVSSD">https://github.com/OpenMPDK/KVSSD</a></code> for all the KV SSD host software components.
 
  
