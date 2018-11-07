@@ -1,4 +1,4 @@
-uNVMe, userspace NVMe Device Driver, is geared to serve LBA SSD as well as KV SSD.
+uNVMe, userspace NVMe Device Driver, is geared to serve KV SSD as well as LBA SSD.
 
 To take advantage of user space driver, uNVMe has designed and implemented as extension of <i>Intel DPDK/SPDK</i>, 
 and further provides additional customer values below.
