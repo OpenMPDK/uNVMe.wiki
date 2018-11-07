@@ -1,4 +1,4 @@
-uNVMe, userspace NVMe Device Driver, is geared to serve LBA and KV SSD.
+uNVMe, userspace NVMe Device Driver, is geared to serve LBA SSD as well as KV SSD.
 
 To take advantage of user space driver, uNVMe has designed and implemented as extension of Intel DPDK/SPDK, 
 and further provides additional customer values below.
@@ -15,6 +15,6 @@ Please take into links below for details of OpenMPDK-uNVMe
     - <code><a href="https://github.com/OpenMPDK/uNVMe/blob/master/doc/uNVMe2.0_as_kv_user_space_driver.pdf">uNVMe2.0_as_kv_user_space_driver.pdf</a></code>
 
 uNVMe is provided as one of components of the KV host software.
-please refer to <code>https://github.com/OpenMPDK/KVSSD</code> for all of KV SSD host software.
+please refer to <code>https://github.com/OpenMPDK/KVSSD</code> for all the KV SSD host software components.
 
  
