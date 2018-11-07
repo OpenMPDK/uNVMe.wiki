@@ -6,7 +6,8 @@ and further provides additional customer values below.
   - Handles diverse IO characteristics out of real world application such as async IO and queue sharing.
   - Provide APIs for an application to easier integration by abstracting NVMe protocol and hugepage memory nature.
 
-Please take into links below for details of OpenMPDK-uNVMe 
+Please take into links below for details of OpenMPDK-uNVMe
+<br>
     - <code><a href="https://github.com/OpenMPDK/uNVMe/blob/master/doc/uNVMe2.0_SDK_Evaluation_Guide_v1.1.pdf">uNVMe2.0_SDK_Evaluation_Guide_v1.1.pdf</a></code>
 <br>
     - <code><a href="https://github.com/OpenMPDK/uNVMe/blob/master/doc/uNVMe2.0_SDK_Programming_Guide_v1.1.pdf">uNVMe2.0_SDK_Programming_Guide_v1.1.pdf</a></code>
