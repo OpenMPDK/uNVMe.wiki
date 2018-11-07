@@ -3,12 +3,12 @@ uNVMe, userspace NVMe device driver, is geared to serve KV SSD as well as LBA SS
 ![Why Userspace Driver](images/why_userspace_driver.png)
 To take the advantages of user space driver, uNVMe has designed and implemented as extension of <i>Intel DPDK/SPDK</i>, 
 and further provides additional customer values below.
-  - <code> APIs and BM Tools such as fio io engine for KV SSD. </code>
   - <code> Sophisticated means to tune host cpu and memory resource usage. </code>
   - <code> Handles diverse IO characteristics out of real world application such as async IO and queue sharing. </code>
   - <code> APIs for easier application integration by abstracting NVMe protocol and hugepage memory nature. </code>
+  - <code> APIs and BM Tools compatible with both KV and LBA SSD such as fio engine. </code>
 
-Please take into links below for details of OpenMPDK-uNVMe
+Please take a look below documents for details of OpenMPDK-uNVMe
 <br>
     - <code><a href="https://github.com/OpenMPDK/uNVMe/blob/master/doc/uNVMe2.0_SDK_Evaluation_Guide_v1.1.pdf">uNVMe2.0_SDK_Evaluation_Guide_v1.1.pdf</a></code>
 <br>
@@ -17,7 +17,7 @@ Please take into links below for details of OpenMPDK-uNVMe
     - <code><a href="https://github.com/OpenMPDK/uNVMe/blob/master/doc/uNVMe2.0_as_kv_user_space_driver.pdf">uNVMe2.0_as_kv_user_space_driver.pdf</a></code>
 
 <br>
-uNVMe is provided as one of components of the KV host software.
+uNVMe is one of components of the KV host software.
 <br>
 Please refer to <code><a href="https://github.com/OpenMPDK/KVSSD">https://github.com/OpenMPDK/KVSSD</a></code> for all the KV SSD host software components.
 
