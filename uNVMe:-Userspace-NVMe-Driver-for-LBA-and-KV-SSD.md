@@ -15,7 +15,8 @@ Please take into links below for details of OpenMPDK-uNVMe
 <br>
     - <code><a href="https://github.com/OpenMPDK/uNVMe/blob/master/doc/uNVMe2.0_as_kv_user_space_driver.pdf">uNVMe2.0_as_kv_user_space_driver.pdf</a></code>
 
+<br>
 uNVMe is provided as one of components of the KV host software.
-please refer to <code>https://github.com/OpenMPDK/KVSSD</code> for all the KV SSD host software components.
+Please refer to <code>https://github.com/OpenMPDK/KVSSD</code> for all the KV SSD host software components.
 
  
